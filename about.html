@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Your Name</a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link nav-link-active">About</a>
+        <a href="work/case-study-1.html" class="nav-link">Work</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>About me</h1>
+        <p class="lead">
+          A short bio about your background, focus, and what makes your work unique.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container text-content">
+        <h2>Background</h2>
+        <p>
+          Write about your professional background here: how you got started, what you
+          specialize in, and the types of problems you enjoy solving.
+        </p>
+
+        <h2>Approach</h2>
+        <p>
+          Describe how you work with clients or teams, your design / development
+          philosophy, and what people can expect when they collaborate with you.
+        </p>
+
+        <h2>Skills</h2>
+        <ul>
+          <li>Design: UX, UI, prototyping, design systems</li>
+          <li>Development: HTML, CSS, JavaScript, front-end frameworks</li>
+          <li>Collaboration: workshop facilitation, stakeholder communication</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
